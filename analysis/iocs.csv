@@ -1,0 +1,5 @@
+﻿IOC_Type,Observed_Value,Role_or_Significance,Supporting_Lines
+IP_Source,203.0.113.45,Source IP for failed logins/session/download,1-4
+IP_Target,192.168.1.10,Target host/server,1-4
+Filename,update_check.ps1,Downloaded file with status 200,4
+Domain_URL,Not observed,No domain or URL present in sample log,N/A
